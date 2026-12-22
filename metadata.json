@@ -1,0 +1,6 @@
+{
+  "name": "VeroCAD AR",
+  "description": "Sobreposição 3D transparente sobre a câmera para inspeção visual de peças e montagens do SolidWorks.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
